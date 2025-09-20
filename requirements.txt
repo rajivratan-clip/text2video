@@ -1,0 +1,6 @@
+# File: requirements.txt
+moviepy==1.0.3
+openai
+groq
+requests
+Pillow==9.5.0
